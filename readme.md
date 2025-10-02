@@ -65,7 +65,7 @@ Product not found in dataset!
 
 1. Clone the repository:
    ```
-   git clone https://github.com/yourusername/Myntra-fashion_recommender.git
+   git clone https://github.com/RAPTOR-sr/Myntra-fashion_recommender.git
    cd Myntra-fashion_recommender
    ```
 
