@@ -12,7 +12,7 @@ This project creates a recommendation system that:
 
 ## Dataset
 
-The system uses the ["Myntra Products Dataset"](https://www.kaggle.com/datasets/joebeachcapital/myntra-products-2020) from Kaggle, which contains information about various fashion products available on Myntra. The dataset includes the following features:
+The system uses the ["Myntra Products Dataset"](https://www.kaggle.com/datasets/ronakbokaria/myntra-products-dataset) from Kaggle, which contains information about various fashion products available on Myntra. The dataset includes the following features:
 
 ```
 Index(['id', 'name', 'img', 'asin', 'price', 'mrp', 'rating', 'ratingTotal',
